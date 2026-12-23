@@ -1,0 +1,6 @@
+pandas
+plotly
+streamlit
+requests
+python-dotenv
+groq
